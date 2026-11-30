@@ -3,6 +3,8 @@
 # Ogni aggiunta passa da una PR approvata e da un'installazione fatta dall'utente con la propria password.
 claude ALL=(root) NOPASSWD: /usr/local/sbin/carma-test-riavvia ""
 claude ALL=(root) NOPASSWD: /usr/local/sbin/carma-dr-aggiorna ""
+# CARMA dati TEST (5433): richiesta letta da /home/claude/ops-staging/carma-dati (CARMA ops/sbin/README.md).
+claude ALL=(root) NOPASSWD: /usr/local/sbin/carma-test-dati ""
 # Delivery Planner: script senza argomenti che lanciano /usr/local/sbin/dp-rilascio-motore (non elencato qui).
 claude ALL=(root) NOPASSWD: /usr/local/sbin/dp-test-attiva ""
 claude ALL=(root) NOPASSWD: /usr/local/sbin/dp-test-ripristina ""

@@ -209,5 +209,8 @@ con `ops/backup-sfoltisci.sh` e timer settimanale (regole in `ops/sbin/README.md
 Migrazioni del database: le applica l'utente (decisione del 23/11/2026); gli script si fermano e poi
 proseguono con `--migrazioni-applicate`.
 
+Dati del PostgreSQL TEST CARMA (decisione del 30/11/2026): backup, import con anteprima, conteggi e ripristino
+passano da `/usr/local/sbin/carma-test-dati` (CARMA `ops/sbin/README.md`); lo schema resta all'utente.
+
 Da fare: installazione e collaudo degli script di Delivery Planner; fusi orari dei server (192.168.1.20 è
 in UTC) da portare a Europe/Rome.
