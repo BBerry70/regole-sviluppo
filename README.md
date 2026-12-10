@@ -26,6 +26,7 @@ e questo repository va aggiornato con una pull request.
 | Delivery Planner | [BBerry70/delivery-planner](https://github.com/BBerry70/delivery-planner) | 192.168.1.126:8022 | Procedura v1.2 + `AGENTS.md` del progetto |
 | SOFIA | [BBerry70/sofia](https://github.com/BBerry70/sofia) | 192.168.1.126:8020 | Procedura v1.2 + `AGENTS.md` del progetto |
 | PRIST | [BBerry70/prist_mvp](https://github.com/BBerry70/prist_mvp) | 192.168.1.126:8090 | Procedura v1.2 + `AGENTS.md` del progetto |
+| FARMA | [BBerry70/FARMA](https://github.com/BBerry70/FARMA) | 192.168.1.126, porta da definire (requisiti fase 1 pronti, sviluppo non avviato) | Procedura v1.2; `AGENTS.md` del progetto da creare |
 | Agent marketing | SonyVine/agent-marketing-doppincolla | da definire | Procedura v1.2; referente Sonia |
 
 Fuori perimetro: `BBerry70/CondominiApp`, seguito da un altro account. Queste regole non si applicano e non va modificato.
