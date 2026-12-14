@@ -23,6 +23,13 @@ regole-sviluppo, poi ricopiarlo in `~/.claude/CLAUDE.md`.
 | CARMA | `~/lavoro/CARMA` | `/opt/test/acrm/app`, `carma-test.service`, :18000, PG 5433/acrm | `/opt/acrm/app`, `acrm.service`, :8000 | `/opt/acrm/app`, servizi mascherati |
 | Delivery Planner | `~/lavoro/delivery-planner` | `/opt/test/delivery-planner/current`, `delivery-planner-test.service`, :18022, PG 5433 | `/opt/delivery-planner/current`, `delivery-planner.service`, :8022 | `/opt/delivery-planner/current`, servizio mascherato |
 
+## Dati CARMA e ARCA
+- Prima di scrivere SQL su CARMA (PostgreSQL) o ARCA (SQL Server), in qualunque progetto: leggere il dizionario
+  dati in `~/lavoro/CARMA/doc/dizionario-dati/README.md` (su GitHub: BBerry70/CARMA, `doc/dizionario-dati/`).
+- Regole minime: date ARCA come `'AAAAMMGG'` (mai `'AAAA-MM-GG'`, letto come anno-giorno-mese); vendite = righe
+  `OC` senza CONAI e servizi; letture solo con `ops/arca-lettura.sh` e `psql` in sola lettura sulla PRODUZIONE;
+  mai dati personali o segreti nelle estrazioni.
+
 ## Comandi
 - Stato di un progetto (solo lettura): `~/lavoro/<progetto>/ops/stato.sh`
 - Skill: `/allineamento` (stato di tutti i progetti), `/modifica` (dalla richiesta alla PR),
